@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="en" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self'; style-src 'self'; script-src 'self'">
+<meta name="description" content="Nolivo: a local-first, private personal archive for your journal, notes, web pages and files.">
+<title>Nolivo — Your Life. Your Knowledge. Your Archive.</title>
+<link rel="icon" href="img/logo.svg">
+<link rel="stylesheet" href="style.css">
+<script src="lang.js" defer></script>
+</head>
+<body>
+<header class="wrap top">
+  <span class="brand"><img src="img/logo.svg" alt="" width="32" height="32">Nolivo</span>
+  <button type="button" id="lang">العربية</button>
+</header>
+<main class="wrap">
+  <section class="hero">
+    <h1><span class="en" lang="en">Your Life. Your Knowledge. Your Archive.</span><span class="ar" lang="ar">حياتك. معرفتك. أرشيفك.</span></h1>
+    <p class="lead"><span class="en" lang="en">A personal archive that lives on your own computer. No account, no cloud, no tracking.</span><span class="ar" lang="ar">أرشيف شخصي على جهازك أنت. من غير حساب ولا سحابة ولا تتبع.</span></p>
+    <p class="actions">
+      <a class="button" href="https://github.com/Noahener/nolivo/releases/latest/download/Nolivo_1.0.0_x64-setup.exe"><span class="en" lang="en">Download for Windows</span><span class="ar" lang="ar">حمّل لويندوز</span></a>
+      <a class="button secondary" href="https://github.com/Noahener/nolivo/releases/latest/download/Nolivo_1.0.0_amd64.deb"><span class="en" lang="en">Download for Linux (.deb)</span><span class="ar" lang="ar">حمّل للينكس (.deb)</span></a>
+    </p>
+    <p class="small"><span class="en" lang="en">Version 1.0.0, 64-bit. <a href="https://github.com/Noahener/nolivo/releases">All releases</a></span><span class="ar" lang="ar">الإصدار 1.0.0، ‏64-bit. <a href="https://github.com/Noahener/nolivo/releases">كل الإصدارات</a></span></p>
+  </section>
+  <section class="notice">
+    <h2 class="en" lang="en">Before you install</h2><h2 class="ar" lang="ar">قبل ما تسطّب</h2>
+    <ul>
+      <li><span class="en" lang="en">This is a first release. Nolivo has had no external security audit. Keep backups.</span><span class="ar" lang="ar">ده أول إصدار، وNolivo ماتعملوش مراجعة أمنية خارجية. خد نسخ احتياطية.</span></li>
+      <li><span class="en" lang="en">The Windows installer is new, little tested and not code signed. Windows may warn you: choose More info, then Run anyway, only if you downloaded it from this page.</span><span class="ar" lang="ar">نسخة ويندوز جديدة وتجربتها قليلة ومش موقّعة رقميًا. ويندوز ممكن يحذّرك: اختار More info وبعدين Run anyway، بس لو نزّلتها من الصفحة دي.</span></li>
+      <li><span class="en" lang="en">If you lose both your password and your recovery key, nobody can open an encrypted archive.</span><span class="ar" lang="ar">لو ضيّعت كلمة السر ومفتاح الاسترداد مع بعض، محدش هيقدر يفتح الأرشيف المشفّر.</span></li>
+      <li><span class="en" lang="en">There is no sync, no mobile app and no Mac version.</span><span class="ar" lang="ar">مفيش مزامنة ولا تطبيق موبايل ولا نسخة ماك.</span></li>
+    </ul>
+  </section>
+  <section>
+    <h2 class="en" lang="en">What it keeps</h2><h2 class="ar" lang="ar">بيحفظلك إيه</h2>
+    <div class="grid"><div><h3 class="en" lang="en">Journal and notes</h3><h3 class="ar" lang="ar">اليوميات والملاحظات</h3><p class="en" lang="en">Markdown, autosave and quick capture.</p><p class="ar" lang="ar">Markdown وحفظ تلقائي وتسجيل سريع.</p></div><div><h3 class="en" lang="en">Web pages, offline</h3><h3 class="ar" lang="ar">صفحات ويب من غير نت</h3><p class="en" lang="en">Save a public page and read it later without a connection.</p><p class="ar" lang="ar">احفظ صفحة عامة واقرأها بعدين من غير اتصال.</p></div><div><h3 class="en" lang="en">Library</h3><h3 class="ar" lang="ar">المكتبة</h3><p class="en" lang="en">PDF, EPUB, pictures, sound, video and other files.</p><p class="ar" lang="ar">PDF وEPUB وصور وصوت وفيديو وملفات تانية.</p></div><div><h3 class="en" lang="en">Memory</h3><h3 class="ar" lang="ar">الذاكرة</h3><p class="en" lang="en">Old entries come back to you, with the reason shown.</p><p class="ar" lang="ar">التدوينات القديمة بترجعلك، ومعاها السبب.</p></div><div><h3 class="en" lang="en">Profiles</h3><h3 class="ar" lang="ar">ملفات شخصية</h3><p class="en" lang="en">Separate archives on one computer, each with its own password.</p><p class="ar" lang="ar">أرشيفات منفصلة على نفس الجهاز، كل واحد بكلمة سر.</p></div><div><h3 class="en" lang="en">Your data</h3><h3 class="ar" lang="ar">بياناتك</h3><p class="en" lang="en">Verified backups, restore, export and import.</p><p class="ar" lang="ar">نسخ احتياطي متأكد منه، واسترجاع وتصدير واستيراد.</p></div></div>
+  </section>
+  <section>
+    <h2 class="en" lang="en">Private by design</h2><h2 class="ar" lang="ar">الخصوصية من الأساس</h2>
+    <p class="en" lang="en">Archives are encrypted by default with a password and a recovery key. The network is used only when you ask Nolivo to save a web page or download a file.</p><p class="ar" lang="ar">الأرشيف متشفّر افتراضيًا بكلمة سر ومفتاح استرداد. الشبكة بتتستخدم بس لما تطلب حفظ صفحة أو تحميل ملف.</p>
+  </section>
+  <section>
+    <h2 class="en" lang="en">Screenshots</h2><h2 class="ar" lang="ar">صور من التطبيق</h2>
+    <p class="en small" lang="en">From the running app on Linux, with made-up content.</p><p class="ar small" lang="ar">من التطبيق وهو شغال على لينكس، بمحتوى تجريبي.</p>
+    <div class="shots"><figure><a href="img/home.png"><img src="img/home.png" alt="Home" loading="lazy"></a><figcaption><span class="en" lang="en">Home</span><span class="ar" lang="ar">الرئيسية</span></figcaption></figure><figure><a href="img/journal.png"><img src="img/journal.png" alt="Journal" loading="lazy"></a><figcaption><span class="en" lang="en">Journal</span><span class="ar" lang="ar">اليوميات</span></figcaption></figure><figure><a href="img/web.png"><img src="img/web.png" alt="Saved web page" loading="lazy"></a><figcaption><span class="en" lang="en">Saved web page</span><span class="ar" lang="ar">صفحة محفوظة</span></figcaption></figure><figure><a href="img/memory.png"><img src="img/memory.png" alt="Memory" loading="lazy"></a><figcaption><span class="en" lang="en">Memory</span><span class="ar" lang="ar">الذاكرة</span></figcaption></figure><figure><a href="img/profiles.png"><img src="img/profiles.png" alt="Profiles" loading="lazy"></a><figcaption><span class="en" lang="en">Profiles</span><span class="ar" lang="ar">الملفات الشخصية</span></figcaption></figure><figure><a href="img/arabic.png"><img src="img/arabic.png" alt="Arabic interface" loading="lazy"></a><figcaption><span class="en" lang="en">Arabic interface</span><span class="ar" lang="ar">الواجهة العربية</span></figcaption></figure></div>
+  </section>
+</main>
+<footer class="wrap">
+  <p><span class="en" lang="en">Developer: Yousef Adel</span><span class="ar" lang="ar">المطوّر: Yousef Adel</span></p>
+  <p dir="ltr"><a href="https://github.com/Noahener">github.com/Noahener</a> · <a href="mailto:noahworks@proton.me">noahworks@proton.me</a></p>
+  <p><a href="https://github.com/Noahener/nolivo/issues/new"><span class="en" lang="en">Report a bug</span><span class="ar" lang="ar">بلّغ عن مشكلة</span></a> <span class="en" lang="en">(leave private content out)</span><span class="ar" lang="ar">(من غير محتوى خاص)</span></p>
+  <p class="small" dir="ltr">© Yousef Adel. All Rights Reserved.</p>
+</footer>
+</body>
+</html>

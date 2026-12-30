@@ -1,0 +1,14 @@
+<svg viewBox="0 0 256 256" xmlns="http://www.w3.org/2000/svg" xmlns:c2pa="http://c2pa.org/manifest">
+  <defs>
+    <linearGradient id="thread" gradientUnits="userSpaceOnUse" x1="65" y1="175" x2="191" y2="75">
+      <stop offset="0%" stop-color="#B99AFF"/>
+      <stop offset="100%" stop-color="#E9D7FF"/>
+    </linearGradient>
+  <radialGradient id="d" cx="0.35" cy="0.35" r="0.75"><stop offset="0%" stop-color="#FFC9A8"/><stop offset="100%" stop-color="#F472B6"/></radialGradient></defs>
+  <rect width="256" height="256" rx="56" fill="#100D20"/>
+  <g transform="translate(128 128) scale(1.08) translate(-128 -128)">
+    <path d="M65 155 C65 75 112 65 128 128 C144 191 191 191 191 101"
+      fill="none" stroke="url(#thread)" stroke-width="24" stroke-linecap="round"/>
+    <circle cx="191" cy="101" r="18" fill="url(#d)"/>
+  </g>
+</svg>
